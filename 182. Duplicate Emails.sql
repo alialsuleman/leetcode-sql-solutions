@@ -1,0 +1,1 @@
+SELECT p1.email  FROM Person AS p1 GROUP BY email HAVING count(*)> 1 ;

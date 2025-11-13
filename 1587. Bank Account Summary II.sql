@@ -1,0 +1,1 @@
+SELECT u.name   , Sum(t.amount) AS balance    FROM Transactions  AS t  , Users AS u  WHERE u.account  = t.account  GROUP BY t.account  HAVING SUM(t.amount) > 10000;

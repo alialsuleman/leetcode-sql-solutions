@@ -1,0 +1,1 @@
+SELECT s.name FROM SalesPerson AS s LEFT JOIN Orders AS o ON s.sales_id = o.sales_id AND o.com_id = (SELECT TOP 1  com_id FROM Company WHERE name = 'RED' ) WHERE com_id IS NULL ;
